@@ -1,0 +1,36 @@
+{
+  "num_movies": 10000,
+  "vocab_size": 5000,
+  "models": [
+    {
+      "name": "Bag-of-Words",
+      "genre_hit_rate_at_5": 93.32,
+      "mean_genre_jaccard_at_5": 55.51,
+      "avg_top1_cosine_pct": 32.81
+    },
+    {
+      "name": "Plain TF-IDF",
+      "genre_hit_rate_at_5": 78.69,
+      "mean_genre_jaccard_at_5": 38.53,
+      "avg_top1_cosine_pct": 27.82
+    },
+    {
+      "name": "Weighted TF-IDF",
+      "genre_hit_rate_at_5": 96.25,
+      "mean_genre_jaccard_at_5": 66.47,
+      "avg_top1_cosine_pct": 34.92
+    },
+    {
+      "name": "Semantic Embeddings (MiniLM)",
+      "genre_hit_rate_at_5": 81.4,
+      "mean_genre_jaccard_at_5": 39.83,
+      "avg_top1_cosine_pct": 58.38
+    },
+    {
+      "name": "Hybrid (Semantic + Genre)",
+      "genre_hit_rate_at_5": 92.02,
+      "mean_genre_jaccard_at_5": 52.52,
+      "avg_top1_cosine_pct": 46.5
+    }
+  ]
+}

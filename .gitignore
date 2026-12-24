@@ -1,0 +1,22 @@
+# Python environment (large, not part of the project code)
+.venv/
+__pycache__/
+*.pyc
+
+# Local tool files
+.freebuff/
+.vscode/
+streamlit.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Generated similarity matrices (each about 381 MB; over GitHub's 100 MB file limit).
+# They are outputs of the build scripts, not source files.
+# Rebuild them with:
+#   python build_model.py
+#   python build_semantic.py
+similarity.pkl
+similarity_bow.pkl
+semantic_similarity.pkl
+hybrid_similarity.pkl
